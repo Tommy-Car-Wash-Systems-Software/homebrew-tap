@@ -1,6 +1,6 @@
 cask "stretch-goal" do
-  version "0.8.2"
-  sha256 "dad05bcc07c6018e4d2e9c43f8d58a0bd4c193af2c0bfcb7e79761e4b427514a"
+  version "0.8.3"
+  sha256 "b0e63da8f476483f360f1e8df77703d66b163c1b43493fe253c1a1c4ff5da2ee"
 
   url "https://github.com/Tommy-Car-Wash-Systems-Software/stretch-goal/releases/download/v#{version}/StretchGoal-#{version}.zip"
   name "Stretch Goal"
